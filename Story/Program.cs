@@ -4,7 +4,7 @@
 // isAlive = 16 != 6;
 // isAlive = 16 == 6;
 
-
+Console.WriteLine("Vad heter du?");
 string name = Console.ReadLine();
 
 if (name == "Micke")
